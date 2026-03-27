@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Petryza Canopy Archive | Privacy Policy</title>
+  <meta name="description" content="Privacy Policy of Petryza Canopy Archive — how we collect, use, protect, and respect your personal data in the purple garden of wisdom.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Poppins', 'Helvetica Neue', sans-serif;
+      background: linear-gradient(145deg, #f9f3ff 0%, #f0e6fa 100%);
+      color: #2e1a3a;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-deep: #4b2e6b;
+      --purple-medium: #7b4a9e;
+      --purple-soft: #aa8bc9;
+      --purple-lavender: #d9c6f0;
+      --purple-glow: #c9b2e6;
+      --gold-accent: #e6c87c;
+      --dark-charcoal: #2c1e36;
+    }
+
+    .header {
+      background: rgba(75, 46, 107, 0.94);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff, #e2c9ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo p {
+      font-size: 0.8rem;
+      opacity: 0.85;
+    }
+
+    .nav-links a {
+      color: #f3eaff;
+      margin-left: 1.8rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefc0;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 2rem 1rem;
+    }
+
+    /* privacy hero */
+    .privacy-hero {
+      background: linear-gradient(107deg, #4a2c64 0%, #6a4790 100%);
+      border-radius: 2rem;
+      padding: 2rem 2.5rem;
+      margin-bottom: 2.5rem;
+      color: white;
+      box-shadow: 0 20px 35px -12px rgba(76, 46, 107, 0.4);
+    }
+    .privacy-hero h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.3px;
+    }
+    .privacy-hero p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      opacity: 0.92;
+    }
+
+    /* main legal card */
+    .legal-card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 12px 28px rgba(85, 55, 110, 0.12);
+      border: 1px solid var(--purple-lavender);
+    }
+    .legal-card h2 {
+      color: var(--purple-deep);
+      font-size: 1.8rem;
+      margin-top: 1.8rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--purple-medium);
+      padding-left: 1rem;
+    }
+    .legal-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-card h3 {
+      color: #5e3a84;
+      margin: 1.2rem 0 0.6rem 0;
+      font-size: 1.35rem;
+    }
+    .legal-card p {
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+      text-align: justify;
+      color: #2c1e32;
+    }
+    .legal-card ul, .legal-card ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+    }
+    .legal-card li {
+      margin: 0.4rem 0;
+      line-height: 1.5;
+    }
+    .highlight-purple {
+      background: var(--purple-lavender);
+      padding: 0.2rem 0.4rem;
+      border-radius: 12px;
+      font-weight: 500;
+    }
+    .legal-note {
+      background: #f2ebfa;
+      border-radius: 1.5rem;
+      padding: 1.2rem 1.8rem;
+      margin: 1.8rem 0;
+      border-left: 6px solid var(--purple-medium);
+    }
+    .update-date {
+      font-style: italic;
+      text-align: right;
+      margin-top: 2rem;
+      color: #5f4b74;
+      border-top: 1px dashed var(--purple-soft);
+      padding-top: 1rem;
+    }
+    footer {
+      background: #261c30;
+      color: #dac9f0;
+      padding: 2.5rem 2rem;
+      margin-top: 2rem;
+      border-radius: 2rem 2rem 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .footer-address, .footer-contact {
+      background: #3b2b48;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+    }
+    hr {
+      border-color: #7e62a3;
+      margin: 1rem 0;
+    }
+    @media (max-width: 780px) {
+      .nav-container { flex-direction: column; align-items: center; }
+      .nav-links a { margin: 0 0.8rem; display: inline-block; }
+      .privacy-hero h1 { font-size: 1.9rem; }
+      .container { padding: 1.2rem; }
+      .legal-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 Petryza Canopy Archive</h1>
+      <p>purple chronicles · verdant legacy</p>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Service</a>
+      <a href="privacy.html" style="border-bottom-color: var(--gold-accent);">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Privacy hero section -->
+  <div class="privacy-hero">
+    <h1>🔏 Privacy Policy</h1>
+    <p>Your personal data is as delicate as a violet petal. At Petryza Canopy Archive, we are committed to protecting your privacy, honoring your trust, and being transparent about how we collect, use, and safeguard information when you explore our purple garden of knowledge.</p>
+  </div>
+
+  <div class="legal-card">
+    <h2>1. Who We Are & Scope</h2>
+    <p>Petryza Canopy Archive (“we,” “us,” “our”) operates the website <strong>www.petryza-archive.com</strong> (the “Archive”). This Privacy Policy explains our practices regarding the collection, use, disclosure, and protection of personal information of visitors, subscribers, and registered users. By interacting with the Archive — whether you’re browsing articles, signing up for our newsletter, or participating in community workshops — you agree to the terms described herein. If you do not consent, please discontinue use of our services. This policy incorporates principles of GDPR, CCPA, and other applicable privacy frameworks to ensure your rights are respected globally.</p>
+
+    <h2>2. Information We Collect</h2>
+    <p>We collect only the information necessary to enrich your experience and maintain our services. The categories include:</p>
+    <ul>
+      <li><strong>Voluntary Information:</strong> When you subscribe to our newsletter, register for events, comment on articles, or contact us via forms, you may provide your name, email address, location (optional), and any message content.</li>
+      <li><strong>Automated Information:</strong> As you navigate the Archive, we automatically collect usage data such as IP address, browser type, device identifiers, pages visited, time spent, referring URLs, and interactions with embedded content. This helps us understand how our community engages with purple gardening wisdom.</li>
+      <li><strong>Cookies & Similar Technologies:</strong> We use cookies, local storage, and pixel tags to remember preferences, analyze trends, and deliver a seamless experience. For detailed information, please refer to our <a href="cookies.html" style="color: var(--purple-medium); font-weight: 500;">Cookies Policy</a>.</li>
+      <li><strong>User-Generated Content:</strong> If you share garden photos, stories, or forum posts, any personal details included become visible as per your settings. Please avoid sharing sensitive data in public areas.</li>
+    </ul>
+
+    <div class="legal-note">
+      🌱 <strong>Minimal collection commitment:</strong> We never intentionally collect sensitive data (like health or financial details). If you choose to share such information in communications, you acknowledge that it is at your own discretion.
+    </div>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>Your data helps us cultivate a better Archive. Primary purposes include:</p>
+    <ul>
+      <li>Delivering personalized content, horticultural recommendations, and relevant updates.</li>
+      <li>Improving site functionality, performance, and user experience through analytics.</li>
+      <li>Sending newsletters, event invitations, and seasonal gardening guides (only with your consent).</li>
+      <li>Responding to inquiries, support tickets, or collaboration proposals.</li>
+      <li>Preventing fraud, ensuring security, and enforcing our Terms of Service.</li>
+      <li>Complying with legal obligations and protecting the rights of the Archive and its community.</li>
+    </ul>
+    <p>We do not sell, rent, or trade your personal information to third parties for marketing purposes. Any sharing of data is strictly limited to trusted service providers who assist in operating our website (e.g., email platforms, analytics, hosting) under strict confidentiality agreements.</p>
+
+    <h2>4. Legal Basis for Processing (GDPR & Beyond)</h2>
+    <p>For individuals in the European Economic Area (EEA) or UK, our processing relies on one or more of the following lawful bases: (a) your explicit consent; (b) performance of a contract (e.g., event registration); (c) compliance with legal obligations; (d) legitimate interests such as improving our services, securing the site, and communicating with our community, provided such interests do not override your privacy rights. You may withdraw consent at any time without affecting the lawfulness of processing based on consent before its withdrawal.</p>
+
+    <h2>5. Data Sharing & Third-Party Services</h2>
+    <p>We engage reputable third-party vendors to support the Archive:</p>
+    <ul>
+      <li><strong>Analytics:</strong> We use privacy-friendly analytics (e.g., Plausible or anonymized Google Analytics settings) to understand visitor patterns without revealing individual identities.</li>
+      <li><strong>Email Marketing:</strong> Our newsletter is powered by platforms that store your email and preferences solely for communication you’ve opted into.</li>
+      <li><strong>Hosting & Security:</strong> Your data resides on secure servers with strict access controls.</li>
+      <li><strong>Legal Compliance:</strong> If required by law, court order, or governmental request, we may disclose information to authorities to protect our rights, property, or safety.</li>
+    </ul>
+    <p>All third parties are contractually bound to process data only in accordance with our instructions and applicable privacy laws.</p>
+
+    <h2>6. Data Retention</h2>
+    <p>We retain personal information only as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required by law. For example, subscription data is kept until you unsubscribe; analytics logs are typically anonymized after 26 months. If you request deletion, we will erase or de-identify your personal data within a reasonable timeframe, subject to any legal retention obligations.</p>
+
+    <h2>7. Your Privacy Rights & Choices</h2>
+    <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Right to Access:</strong> Request a copy of the personal data we hold about you.</li>
+      <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete information.</li>
+      <li><strong>Right to Erasure (Right to be Forgotten):</strong> Request deletion of your data when it’s no longer needed or if you withdraw consent.</li>
+      <li><strong>Right to Restrict Processing:</strong> Limit how we use your data while we address a dispute.</li>
+      <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+      <li><strong>Right to Object:</strong> Object to processing based on legitimate interests or direct marketing.</li>
+      <li><strong>Right to Withdraw Consent:</strong> Where consent is the basis, you may withdraw at any time.</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <strong>privacy@petryza-archive.com</strong>. We will respond within 30 days. We never discriminate against users who exercise their privacy rights.</p>
+    <div class="legal-note">
+      🛡️ <strong>California Residents (CCPA):</strong> You have the right to know what personal information we collect, request deletion, and opt-out of any “sale” of data. As we do not sell personal data, no opt-out is required. For verifiable consumer requests, we will confirm receipt within 10 days and provide substantive response within 45 days.
+    </div>
+
+    <h2>8. International Data Transfers</h2>
+    <p>Our Archive is hosted in the United States and managed by a global team. If you access from outside the US, your information may be transferred to, stored, and processed in countries where data protection laws may differ. We implement standard contractual clauses and safeguards to ensure your data remains protected in accordance with this policy and applicable law.</p>
+
+    <h2>9. Children’s Privacy</h2>
+    <p>The Petryza Canopy Archive is intended for general audiences and does not knowingly collect personal information from children under the age of 13 without verifiable parental consent. If we discover that a child under 13 has provided us with personal data, we will delete it immediately. Parents or guardians who believe their child has submitted information may contact us to request removal.</p>
+
+    <h2>10. Security Measures</h2>
+    <p>We implement industry-standard safeguards — including encryption (TLS/SSL), firewalls, access controls, and regular security assessments — to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no internet transmission is 100% secure, and we encourage you to take precautions when sharing data online. In the event of a data breach that affects your rights, we will notify affected individuals and supervisory authorities as required by law.</p>
+
+    <h2>11. Email Communications & Marketing Choices</h2>
+    <p>If you subscribe to our newsletter or event updates, you may receive periodic emails about new articles, webinars, purple garden highlights, and exclusive content. Every marketing email contains an “unsubscribe” link, allowing you to opt out at any time. Even after unsubscribing, we may still send transactional emails related to your account or inquiries.</p>
+
+    <h2>12. Updates to This Privacy Policy</h2>
+    <p>We may revise this Privacy Policy from time to time to reflect changes in technology, legal requirements, or our practices. The “Last Updated” date at the bottom indicates when the latest version became effective. Material changes will be highlighted on our website or via email notice. Your continued use of the Archive after any modifications signifies acceptance of the updated policy. We encourage you to review this page periodically.</p>
+
+    <h2>13. Contact Information & Data Protection Officer</h2>
+    <p>If you have questions, concerns, or wish to submit a privacy request, please contact our designated Data Protection Officer (DPO):</p>
+    <ul>
+      <li>📧 Email: dpo@petryza-archive.com or privacy@petryza-archive.com</li>
+      <li>📬 Postal: Petryza Canopy Archive — Privacy Office, 1240 Violet Lane, Gardenvale, Purple Valley, PV 77801, USA</li>
+      <li>📞 Phone: +1 (800) 547-GROW (4769) [ask for Privacy Team]</li>
+    </ul>
+    <p>We are dedicated to resolving any privacy complaints in a timely and fair manner. If you feel your concerns have not been addressed, you may have the right to lodge a complaint with your local data protection authority.</p>
+
+    <div class="update-date">
+      ✦ Last updated: March 25, 2026 | Version 3.1 — Lavender Clarity Edition ✦
+    </div>
+  </div>
+
+  <!-- Supplementary transparency section: highlights data processing map -->
+  <div class="legal-card" style="background: rgba(245, 239, 252, 0.85);">
+    <h2>🌿 Your Data, Your Garden — Transparency Summary</h2>
+    <p>At Petryza Canopy Archive, privacy is more than a legal requirement; it’s a cornerstone of trust. Below is a simplified guide to how we honor your data rights:</p>
+    <ul>
+      <li><strong>Data collection:</strong> We only gather what’s essential: contact details when you subscribe, usage patterns to improve, and optional survey answers. No hidden trackers, no invasive profiling.</li>
+      <li><strong>Third-party sharing:</strong> Only with essential service providers (e.g., email delivery, analytics anonymization). We never sell data to advertisers or data brokers.</li>
+      <li><strong>Your control:</strong> Unsubscribe with one click, request data export, or ask for deletion — we respond swiftly, usually within 15 days.</li>
+      <li><strong>Security:</strong> All data encrypted in transit (HTTPS) and stored with restricted access; regular security audits keep the purple canopy safe.</li>
+      <li><strong>Cookies & preferences:</strong> You can manage cookie settings at any time via our cookie consent tool. We use only functional and performance cookies with strict anonymization.</li>
+    </ul>
+    <p>We also encourage you to review our <a href="cookies.html" style="color: var(--purple-medium); font-weight: 500;">Cookies Policy</a> for granular details about tracking technologies. For any privacy-related questions, we’re just an email away. Thank you for being part of a mindful gardening community where data ethics bloom alongside lavender and wisteria.</p>
+    <p style="margin-top: 1rem;"><strong>Petryza Pledge:</strong> We continuously improve our privacy practices to align with evolving standards and the expectations of our community. If you have suggestions, we’d love to hear them.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      📍 <span>Address:</span> Petryza Canopy Archive, 1240 Violet Lane, Gardenvale, Purple Valley, PV 77801
+    </div>
+    <div class="footer-contact">
+      📞 <span>Number:</span> +1 (800) 547-GROW (4769)  |  +44 20 7946 0238
+    </div>
+    <div style="font-size:0.85rem;">🌺 Petryza Canopy Archive — Est. 2019 | Preserving purple gardening heritage</div>
+  </div>
+  <hr>
+  <div style="text-align: center; font-size:0.8rem;">© 2025 Petryza Canopy Archive — All rights reserved. Your privacy matters. Read our full Privacy Policy for details on data protection.</div>
+</footer>
+
+</body>
+</html>

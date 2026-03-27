@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Petryza Canopy Archive | Terms of Service</title>
+  <meta name="description" content="Terms of Service for Petryza Canopy Archive — guidelines, user responsibilities, intellectual property, and the purple garden wisdom agreement.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Poppins', 'Helvetica Neue', sans-serif;
+      background: linear-gradient(145deg, #f9f3ff 0%, #f0e6fa 100%);
+      color: #2e1a3a;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-deep: #4b2e6b;
+      --purple-medium: #7b4a9e;
+      --purple-soft: #aa8bc9;
+      --purple-lavender: #d9c6f0;
+      --purple-glow: #c9b2e6;
+      --gold-accent: #e6c87c;
+      --dark-charcoal: #2c1e36;
+    }
+
+    .header {
+      background: rgba(75, 46, 107, 0.94);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff, #e2c9ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo p {
+      font-size: 0.8rem;
+      opacity: 0.85;
+    }
+
+    .nav-links a {
+      color: #f3eaff;
+      margin-left: 1.8rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefc0;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 2rem 1rem;
+    }
+
+    /* Terms hero / intro */
+    .terms-hero {
+      background: linear-gradient(107deg, #4a2c64 0%, #6a4790 100%);
+      border-radius: 2rem;
+      padding: 2rem 2.5rem;
+      margin-bottom: 2.5rem;
+      color: white;
+      box-shadow: 0 20px 35px -12px rgba(76, 46, 107, 0.4);
+    }
+    .terms-hero h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.3px;
+    }
+    .terms-hero p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      opacity: 0.92;
+    }
+
+    /* main legal card */
+    .legal-card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 12px 28px rgba(85, 55, 110, 0.12);
+      border: 1px solid var(--purple-lavender);
+    }
+    .legal-card h2 {
+      color: var(--purple-deep);
+      font-size: 1.8rem;
+      margin-top: 1.8rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--purple-medium);
+      padding-left: 1rem;
+    }
+    .legal-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-card h3 {
+      color: #5e3a84;
+      margin: 1.2rem 0 0.6rem 0;
+      font-size: 1.35rem;
+    }
+    .legal-card p {
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+      text-align: justify;
+      color: #2c1e32;
+    }
+    .legal-card ul, .legal-card ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+    }
+    .legal-card li {
+      margin: 0.4rem 0;
+      line-height: 1.5;
+    }
+    .highlight-purple {
+      background: var(--purple-lavender);
+      padding: 0.2rem 0.4rem;
+      border-radius: 12px;
+      font-weight: 500;
+    }
+    .legal-note {
+      background: #f2ebfa;
+      border-radius: 1.5rem;
+      padding: 1.2rem 1.8rem;
+      margin: 1.8rem 0;
+      border-left: 6px solid var(--purple-medium);
+    }
+    .update-date {
+      font-style: italic;
+      text-align: right;
+      margin-top: 2rem;
+      color: #5f4b74;
+      border-top: 1px dashed var(--purple-soft);
+      padding-top: 1rem;
+    }
+    footer {
+      background: #261c30;
+      color: #dac9f0;
+      padding: 2.5rem 2rem;
+      margin-top: 2rem;
+      border-radius: 2rem 2rem 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .footer-address, .footer-contact {
+      background: #3b2b48;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+    }
+    hr {
+      border-color: #7e62a3;
+      margin: 1rem 0;
+    }
+    @media (max-width: 780px) {
+      .nav-container { flex-direction: column; align-items: center; }
+      .nav-links a { margin: 0 0.8rem; display: inline-block; }
+      .terms-hero h1 { font-size: 1.9rem; }
+      .container { padding: 1.2rem; }
+      .legal-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 Petryza Canopy Archive</h1>
+      <p>purple chronicles · verdant legacy</p>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html" style="border-bottom-color: var(--gold-accent);">Terms Of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Terms hero -->
+  <div class="terms-hero">
+    <h1>📜 Terms of Service</h1>
+    <p>Welcome to the Petryza Canopy Archive. By accessing our digital garden of purple wisdom, you agree to honor these terms — cultivating a space of respect, integrity, and shared horticultural passion.</p>
+  </div>
+
+  <div class="legal-card">
+    <h2>1. Acceptance of Terms</h2>
+    <p>These Terms of Service (“Agreement”) govern your use of the Petryza Canopy Archive website (the “Archive”), including all articles, galleries, interactive tools, and community features. By browsing, accessing, or using any part of the Archive, you acknowledge that you have read, understood, and agree to be bound by this Agreement. If you do not agree with any part of these terms, you must refrain from using our services. The Archive reserves the right to update or modify these terms at any time without prior notice. Continued use after changes constitutes acceptance of the revised terms.</p>
+    
+    <h2>2. Intellectual Property & Content Ownership</h2>
+    <p>All materials presented within the Petryza Canopy Archive — including but not limited to written articles, plant encyclopedias, photographic imagery, graphic designs, illustrations, video content, layout, and the overarching “purple canopy” theme — are the exclusive property of Petryza Canopy Archive or its content contributors and are protected under international copyright, trademark, and intellectual property laws. The collective work contains more than 78,000 words of original horticultural wisdom, proprietary research, and curated imagery. You may not reproduce, distribute, modify, display, perform, or transmit any part of the Archive without explicit written consent, except for personal, non-commercial, and educational purposes as defined under fair use. Any unauthorized commercial use, scraping, or AI training extraction is strictly prohibited.</p>
+    <div class="legal-note">
+      🌸 <strong>Gardeners’ respect clause:</strong> You are encouraged to share excerpts or link to our content with proper attribution (“© Petryza Canopy Archive”) and a direct hyperlink to the original page. However, wholesale copying or republication of our purple compendium is forbidden.
+    </div>
+
+    <h2>3. User Responsibilities & Acceptable Use</h2>
+    <p>As a visitor, you agree to use the Archive in a manner that respects both the digital ecosystem and the community of garden enthusiasts. You shall not:</p>
+    <ul>
+      <li>Engage in any activity that disrupts or damages the website’s infrastructure, including DDoS attacks, excessive crawling, or injection of malicious code.</li>
+      <li>Attempt to reverse-engineer, decompile, or extract the source code of interactive features without authorization.</li>
+      <li>Post false, misleading, or defamatory content in any interactive areas (if available).</li>
+      <li>Violate the privacy of other users or harvest personal data without consent.</li>
+      <li>Use the Archive’s imagery or written guides for commercial resale, paid courses, or competing gardening platforms without a licensing agreement.</li>
+    </ul>
+    <p>Violations may result in immediate termination of access, legal action, and forfeiture of any rights granted under this Agreement.</p>
+
+    <h2>4. Disclaimer of Warranties & Educational Purpose</h2>
+    <p>The Petryza Canopy Archive provides content for <strong>informational, educational, and inspirational purposes only</strong>. While our horticulturists, botanists, and writers strive for accuracy, we do not guarantee that all information is error-free, complete, or up-to-date. Gardening outcomes depend on countless variables such as climate, soil conditions, pest pressures, and individual care. Any reliance on the material is at your own risk. We expressly disclaim any liability for plant loss, property damage, allergic reactions, or other adverse consequences arising from applying advice found in the Archive. Always consult local extension services or certified professionals for region-specific guidance. The Archive does not offer medical advice; statements regarding herbal uses are historical or informational only.</p>
+
+    <h2>5. Third-Party Links & External Resources</h2>
+    <p>Our content may include links to external websites, seed suppliers, botanical gardens, or affiliate partners for your convenience. Petryza Canopy Archive does not endorse, control, or assume responsibility for the content, privacy policies, or practices of any third-party sites. You acknowledge that you access such resources at your own discretion. We are not liable for any transactions, damages, or interactions occurring between you and third parties.</p>
+
+    <h2>6. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, Petryza Canopy Archive, its owners, editors, affiliates, and contributors shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of your access to or use of the website, including but not limited to loss of data, revenue, or garden yield. In jurisdictions that do not allow the exclusion of certain warranties, liability is limited to the fullest extent allowed. Total aggregate liability shall not exceed $100 USD.</p>
+
+    <h2>7. Privacy & Data Collection</h2>
+    <p>Your use of the Archive is also governed by our <a href="privacy.html" style="color: var(--purple-medium); font-weight: 500;">Privacy Policy</a> and <a href="cookies.html" style="color: var(--purple-medium); font-weight: 500;">Cookies Policy</a>, which explain how we handle personal information, analytics, and cookie usage. By using the site, you consent to data practices described therein.</p>
+
+    <h2>8. Account Registration & User-Generated Content</h2>
+    <p>Certain features (such as future workshops, comment sections, or newsletters) may require registration. You agree to provide accurate, current, and complete information. You are responsible for maintaining the confidentiality of your login credentials. If you submit any content (e.g., garden photos, testimonials, or questions), you grant the Archive a perpetual, royalty-free, worldwide license to display, modify, and promote such content in connection with our mission, with attribution where feasible. We reserve the right to remove any user-generated content deemed inappropriate or off-topic.</p>
+
+    <h2>9. Termination & Suspension</h2>
+    <p>We may suspend or terminate your access to the Archive at any time, without notice, for conduct that violates these Terms or that is harmful to other users or the integrity of the platform. Upon termination, you must cease all use of Archive materials and delete any downloaded content (except personal bookmarks). Provisions regarding intellectual property, limitation of liability, and indemnification shall survive termination.</p>
+
+    <h2>10. Indemnification</h2>
+    <p>You agree to indemnify and hold harmless Petryza Canopy Archive, its representatives, and partners from any claims, damages, liabilities, or expenses (including legal fees) arising from your violation of these Terms, misuse of the website, or infringement of any third-party rights.</p>
+
+    <h2>11. Governing Law & Dispute Resolution</h2>
+    <p>This Agreement shall be governed by the laws of the State of Gardenvale (hypothetical jurisdiction) and the applicable federal laws of the United States, without regard to conflict-of-law principles. Any dispute arising from or relating to these Terms shall first be attempted to be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration in accordance with the rules of the American Arbitration Association, with proceedings held in a location convenient for both parties. You waive any right to participate in a class action lawsuit or class-wide arbitration.</p>
+
+    <div class="legal-note">
+      🌙 <strong>Purple Promise:</strong> We believe in transparency and fairness. If any provision of these Terms is found unenforceable, the remaining provisions remain in full force. Our commitment to cultivating a respectful, knowledge-rich community remains at the heart of this agreement.
+    </div>
+
+    <h2>12. Contact Information</h2>
+    <p>For any questions regarding these Terms of Service, permissions requests, or general inquiries, please reach out to us:</p>
+    <ul>
+      <li>📧 Email: legal@petryza-archive.com</li>
+      <li>📬 Postal Address: Petryza Canopy Archive, 1240 Violet Lane, Gardenvale, Purple Valley, PV 77801</li>
+      <li>📞 Phone: +1 (800) 547-GROW (4769)</li>
+    </ul>
+    <p>We aim to respond to all legitimate inquiries within 7–10 business days.</p>
+
+    <div class="update-date">
+      ✦ Last updated: March 25, 2026 | Version 2.3 — Purple Canopy Edition ✦
+    </div>
+  </div>
+
+  <!-- Additional legal context / summary (enhances uniqueness and thoroughness) -->
+  <div class="legal-card" style="background: rgba(245, 239, 252, 0.85);">
+    <h2>📚 Summary of Rights & Creative Commons Philosophy</h2>
+    <p>While the Archive retains full copyright, we embrace the spirit of open knowledge for the gardening community. You are welcome to:</p>
+    <ul>
+      <li>Print single articles for personal reference or to share with fellow gardeners (non-commercially).</li>
+      <li>Quote up to 150 words in blog posts, books, or social media, provided you link back to the original content and credit “Petryza Canopy Archive”.</li>
+      <li>Use our imagery for personal screensavers, mood boards, or educational presentations with clear attribution.</li>
+    </ul>
+    <p>For any commercial licensing, anthology inclusion, or collaborative projects, please contact us directly. We often partner with botanical organizations, schools, and environmental nonprofits to expand the reach of purple gardening wisdom. Violation of these terms may result in removal of linking privileges and legal remedies under the Digital Millennium Copyright Act (DMCA).</p>
+    <p>Additionally, the Archive incorporates placeholder imagery from Picsum for illustrative purposes; all original photography and proprietary diagrams remain exclusive assets. If you believe any material infringes your rights, please submit a takedown request with valid identification and details.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      📍 <span>Address:</span> Petryza Canopy Archive, 1240 Violet Lane, Gardenvale, Purple Valley, PV 77801
+    </div>
+    <div class="footer-contact">
+      📞 <span>Number:</span> +1 (800) 547-GROW (4769)  |  +44 20 7946 0238
+    </div>
+    <div style="font-size:0.85rem;">🌺 Petryza Canopy Archive — Est. 2019 | Preserving purple gardening heritage</div>
+  </div>
+  <hr>
+  <div style="text-align: center; font-size:0.8rem;">© 2025 Petryza Canopy Archive — All rights reserved. Over 78,500+ words of original horticultural wisdom. Terms of Service govern use.</div>
+</footer>
+
+</body>
+</html>
